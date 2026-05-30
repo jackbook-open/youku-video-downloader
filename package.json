@@ -1,0 +1,30 @@
+{
+  "name": "youku-video-downloader",
+  "version": "2.0.0",
+  "private": true,
+  "description": "优酷视频下载器 - Chrome 扩展 + 本地下载服务",
+  "type": "module",
+  "workspaces": [
+    "downloader",
+    "shared"
+  ],
+  "scripts": {
+    "test": "npm run test --workspace=downloader",
+    "test:unit": "npm run test:unit --workspace=downloader",
+    "test:integration": "npm run test:integration --workspace=downloader",
+    "test:e2e": "npm run test:e2e --workspace=downloader",
+    "test:extension": "playwright test",
+    "test:coverage": "npm run test:coverage --workspace=downloader",
+    "build": "npm run build --workspace=downloader",
+    "verify": "npm run verify --workspace=downloader",
+    "package": "node scripts/package.js",
+    "package:verify": "node scripts/verify-package.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0"
+  }
+}

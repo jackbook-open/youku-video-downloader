@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.exe
+
+# Test coverage
+coverage/
+test-results/
+playwright-report/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+.envrc
+
+# Local downloader state
+downloads/
+.youku-downloader/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Temp files
+tmp/
+temp/
+*.tmp
+.tmp-*/
+
+# Downloaded videos (don't commit test downloads)
+*.mp4
+*.ts
+!**/tests/fixtures/*.ts
+*.flv
+*.f4v
+
+# ffmpeg concat file lists
+filelist*.txt

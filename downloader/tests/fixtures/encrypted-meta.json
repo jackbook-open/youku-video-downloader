@@ -1,0 +1,26 @@
+{
+  "plaintextSize": 1880,
+  "keyHex": "0123456789abcdef0123456789abcdef",
+  "variants": [
+    {
+      "name": "encrypted-segment-seq0.bin",
+      "mode": "implicit-iv",
+      "sequence": 0,
+      "ivHex": "00000000000000000000000000000000",
+      "size": 1888
+    },
+    {
+      "name": "encrypted-segment-seq1.bin",
+      "mode": "implicit-iv",
+      "sequence": 1,
+      "ivHex": "00000000000000000000000000000001",
+      "size": 1888
+    },
+    {
+      "name": "encrypted-segment-iv.bin",
+      "mode": "explicit-iv",
+      "ivHex": "00000000000000000000000000000001",
+      "size": 1888
+    }
+  ]
+}

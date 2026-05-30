@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>优酷视频下载助手</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>优酷视频下载助手</h1>
+      <p class="subtitle">捕获视频流并提交给本地下载器</p>
+    </header>
+
+    <section class="downloader-status" id="downloaderStatus">
+      <span class="status-dot"></span>
+      <div>
+        <div class="status-title" id="downloaderStatusTitle">正在检测本地下载器</div>
+        <div class="status-detail" id="downloaderStatusDetail">http://127.0.0.1:9210</div>
+      </div>
+    </section>
+
+    <section class="task-section task-panel">
+      <div class="section-title">
+        <div>
+          <h2>下载任务栏</h2>
+          <p id="taskSummary" class="section-subtitle">等待任务</p>
+        </div>
+        <button id="btnRefreshTasks" class="btn btn-tiny">刷新</button>
+      </div>
+      <div class="task-list" id="taskList">
+        <div class="empty-state compact">
+          <p>暂无任务</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="settings-panel">
+      <label for="outputDirInput">下载目录</label>
+      <div class="setting-row">
+        <input id="outputDirInput" type="text" spellcheck="false" placeholder="例如 D:\Videos\Youku">
+        <button id="btnSaveOutputDir" class="btn btn-secondary">保存</button>
+      </div>
+      <p id="outputDirHint" class="hint">Chrome 扩展不能直接选择任意系统目录；这里通过本地 downloader 验证并保存路径。</p>
+    </section>
+
+    <section class="video-info" id="videoInfo">
+      <div class="info-row">
+        <span class="label">页面标题</span>
+        <span class="value" id="pageTitle">加载中...</span>
+      </div>
+      <div class="info-row">
+        <span class="label">捕获数量</span>
+        <span class="value" id="urlCount">0</span>
+      </div>
+    </section>
+
+    <section class="actions">
+      <button id="btnRefresh" class="btn btn-primary">刷新列表</button>
+      <button id="btnFillPassword" class="btn btn-secondary">自动填密码</button>
+      <button id="btnClear" class="btn btn-danger">清空</button>
+    </section>
+
+    <section class="url-list" id="urlList">
+      <div class="empty-state">
+        <p>暂未捕获到视频流</p>
+        <p class="hint">在优酷页面播放视频后点击刷新列表</p>
+      </div>
+    </section>
+
+    <footer>
+      <p class="tip">请先启动本地下载器，再提交 HLS 或直链任务。</p>
+    </footer>
+  </div>
+
+  <div class="task-context-menu" id="taskContextMenu" role="menu" hidden>
+    <button type="button" data-action="open-file">打开文件</button>
+    <button type="button" data-action="open-folder">打开文件夹</button>
+    <button type="button" data-action="cancel">取消任务</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "youku-shared",
+  "version": "2.0.0",
+  "private": true,
+  "description": "优酷视频下载器 - 扩展与下载器共享模块",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    "./m3u8-parser": "./m3u8-parser.js",
+    "./constants": "./constants.js"
+  },
+  "license": "MIT"
+}
